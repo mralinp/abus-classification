@@ -1,0 +1,111 @@
+{
+  "training": "4c88b1c4c83a45bde6e0794d05d7033c756b80e6",
+  "analysis": "8f9eb9e49f5ed484131898433e045b4ddc985644",
+  "packages": {
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "trimesh": "5.1.0",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "jobs": [
+    {
+      "fold": 1,
+      "kernel": "abus-mask-fold1-v01",
+      "version": 1,
+      "epochs": 100,
+      "log_seconds": 7414,
+      "runtime": "Tesla T4 2.11.0+cu130 4c88b1c4c83a45bde6e0794d05d7033c756b80e6",
+      "dependencies": [
+        "numpy==2.1.3",
+        "pandas==2.3.3",
+        "pynrrd==1.1.4",
+        "scikit-learn==1.6.1",
+        "scipy==1.16.3",
+        "tdsc-abus2023-pytorch==0.2.3",
+        "torch==2.11.0+cu130"
+      ],
+      "paired_sha256": "6bb0b1f6b318a44ea9577d27b0dfdbc178b3d67310b448b6440d59df471ee6ac",
+      "checkpoint_sha256": "fe6fd12e3c4384f40a2e703b2f26f0cd5c589accb506f619816d30409d5e3d2a"
+    },
+    {
+      "fold": 2,
+      "kernel": "abus-mask-fold2-v01",
+      "version": 1,
+      "epochs": 100,
+      "log_seconds": 7738,
+      "runtime": "Tesla T4 2.11.0+cu130 4c88b1c4c83a45bde6e0794d05d7033c756b80e6",
+      "dependencies": [
+        "numpy==2.1.3",
+        "pandas==2.3.3",
+        "pynrrd==1.1.4",
+        "scikit-learn==1.6.1",
+        "scipy==1.16.3",
+        "tdsc-abus2023-pytorch==0.2.3",
+        "torch==2.11.0+cu130"
+      ],
+      "paired_sha256": "c69b3258d2694afdda3cdc11c6dd470d59a67c033c021783aeb7b42af9508b14",
+      "checkpoint_sha256": "683b15d5d5762594837370e6d2eaae9147de663f50cc2ce1e5ac93c1d5882772"
+    },
+    {
+      "fold": 3,
+      "kernel": "abus-mask-fold3-v01",
+      "version": 1,
+      "epochs": 100,
+      "log_seconds": 7574,
+      "runtime": "Tesla T4 2.11.0+cu130 4c88b1c4c83a45bde6e0794d05d7033c756b80e6",
+      "dependencies": [
+        "numpy==2.1.3",
+        "pandas==2.3.3",
+        "pynrrd==1.1.4",
+        "scikit-learn==1.6.1",
+        "scipy==1.16.3",
+        "tdsc-abus2023-pytorch==0.2.3",
+        "torch==2.11.0+cu130"
+      ],
+      "paired_sha256": "b51f958988fd1ee4cf48a603ec0564f06772b37f5945aada6680520c19a0480e",
+      "checkpoint_sha256": "8317c5c55568b50132d46a736a86f03749ebc1ae4637bfb93d79bea872948d34"
+    },
+    {
+      "fold": 4,
+      "kernel": "abus-mask-fold4-v01",
+      "version": 1,
+      "epochs": 100,
+      "log_seconds": 7437,
+      "runtime": "Tesla T4 2.11.0+cu130 4c88b1c4c83a45bde6e0794d05d7033c756b80e6",
+      "dependencies": [
+        "numpy==2.1.3",
+        "pandas==2.3.3",
+        "pynrrd==1.1.4",
+        "scikit-learn==1.6.1",
+        "scipy==1.16.3",
+        "tdsc-abus2023-pytorch==0.2.3",
+        "torch==2.11.0+cu130"
+      ],
+      "paired_sha256": "34c82e4ade0af520bf847a4ad1d0b2a9c056ee508bcbb939f24177e0951809e9",
+      "checkpoint_sha256": "a5ea9fae2ed03a94ccebb971083a3e34a867574e4e4381fd2ad8dc368b4e681f"
+    },
+    {
+      "fold": 5,
+      "kernel": "abus-mask-fold5-v01",
+      "version": 1,
+      "epochs": 100,
+      "log_seconds": 7972,
+      "runtime": "Tesla T4 2.11.0+cu130 4c88b1c4c83a45bde6e0794d05d7033c756b80e6",
+      "dependencies": [
+        "numpy==2.1.3",
+        "pandas==2.3.3",
+        "pynrrd==1.1.4",
+        "scikit-learn==1.6.1",
+        "scipy==1.16.3",
+        "tdsc-abus2023-pytorch==0.2.3",
+        "torch==2.11.0+cu130"
+      ],
+      "paired_sha256": "213422b95b63945db85e9ee8598806393c4fb4d8b3b0734605412e924ce56a20",
+      "checkpoint_sha256": "b313c15925e98fcaa1635bd173aaeb3c6e33de5778cd1b61c4bcca805ca87f92"
+    }
+  ]
+}

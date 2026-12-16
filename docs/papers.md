@@ -9,6 +9,8 @@ original-author verification, or equivalence to a challenge team's end-to-end pi
 
 ## Current studies
 
+[Paired contour study](reproductions/mask-study.md) — five folds verified, 130 paired predictions. [Results](../results/mask-study/) · [Notebook](../notebooks/mask-study.ipynb) · [Manuscript draft](reproductions/mask-study-manuscript.md).
+
 | Study | Implementation | Notebook | Kaggle kernels | Stored results | Reproduction record / current limitation |
 | --- | --- | --- | --- | --- | --- |
 | Tan 2012 / Tan 2013 | [Tan features](../abus_classification/features/tan/) and [radiomics](../abus_classification/features/radiology/) | [1-tao2013](../notebooks/1-tao2013.ipynb) | No dedicated kernel in this checkout; classical fitting is in the notebook | Results/figures in the notebook | Standalone guide pending; one notebook currently covers both papers |

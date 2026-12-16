@@ -372,13 +372,25 @@ derive better-founded descriptors.
 
 ![Sphere and dented sphere cut open, and the gluing patterns of a Sunada pair](docs/assets/lb-3d-limits.png)
 
-### Phase 4 — Paper ⬜
+### Phase 4 — Paper 🔄
+
+**Contour sensitivity in localized ABUS.** Across 130 development cases, replacing reference
+contours with held-out predictions changed AUC from 0.812 to 0.794 for size plus radial alignment
+and from 0.801 to 0.790 for size plus SP90. The difference in changes was −0.007 (95% interval
+−0.053 to 0.038). Neither method showed a clear retention advantage. The first and twentieth
+area-normalized eigenvalues showed lower agreement than either image feature. Localization used
+reference centroids. No new evaluation on the official Test set was performed.
+
+[Protocol](docs/reproductions/mask-study.md) · [Results notebook](notebooks/mask-study.ipynb) ·
+[Manuscript draft](docs/reproductions/mask-study-manuscript.md)
+
+![Contour agreement and changes in discrimination](docs/assets/mask-study.png)
 
 | | Task |
 | --- | --- |
-| ⬜ | Final experiments, ablations and statistical comparison |
-| ⬜ | Figures and manuscript |
-| ⬜ | Release of code, trained models and evaluation scripts |
+| ✅ | Paired analysis and boundary sensitivity check |
+| 🔄 | Figure and manuscript drafted, author review pending |
+| 🔄 | Code and aggregate results prepared for review. Trained weights remain private. |
 
 ---
 
