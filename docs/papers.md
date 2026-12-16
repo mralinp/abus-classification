@@ -9,7 +9,7 @@ original-author verification, or equivalence to a challenge team's end-to-end pi
 
 ## Current studies
 
-[Paired contour study](reproductions/mask-study.md) — frozen development protocol, pending out-of-fold predictions.
+[Paired contour study](reproductions/mask-study.md) — five folds verified, 130 paired predictions. [Results](../results/mask-study/) · [Notebook](../notebooks/mask-study.ipynb) · [Manuscript draft](reproductions/mask-study-manuscript.md).
 
 | Study | Implementation | Notebook | Kaggle kernels | Stored results | Reproduction record / current limitation |
 | --- | --- | --- | --- | --- | --- |

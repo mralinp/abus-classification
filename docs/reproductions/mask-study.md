@@ -93,3 +93,30 @@ The submission marker prevents a duplicate push after interruption. Inspect Kagg
 before restarting in the same directory. An interrupted worker may have no saved output.
 Private run logs and checksums are kept alongside the downloads. Do not publish that directory.
 See the [working manuscript](mask-study-manuscript.md).
+
+## Completed run and v0.1.0 release candidate
+
+All five version-1 jobs finished on Tesla T4, one seed each. Folds 1, 3 and 5 ran on
+A and folds 2 and 4 on B. All checkpoint digests, epoch counts, fold IDs, labels, mask
+centres and per-case Dice values passed verification. Native volume and mask resampling
+matched on three checked images in each fold. No retraining or change to the primary
+analysis was required. Two empty predictions were retained by the prevalence rule.
+
+The [manifest](../../results/mask-study/manifest.json) records training and analysis revisions,
+package versions, job durations and SHA-256 digests. A clean archive of 8f9eb9e re-extracted
+features from all five private prediction files. Scores and aggregate results agreed within
+numerical tolerance. The eight full-cohort AUCs were checked independently with scikit-learn.
+This verifies analysis reproducibility given the saved predictions. GPU training was not repeated.
+
+To reproduce the new aggregate files, run the analysis above against the private archives.
+For each of size, radial, sp90, lb1 and lb20, concatenate the five paired CSVs and report the
+median and quartiles of the absolute difference between nonmissing reference and predicted
+values. The [notebook](../../notebooks/mask-study.ipynb) reads the aggregate CSVs without
+private inputs. The repository test command and test/test_challenge.py and test/test_kaggle_push.py
+passed, with the local multiprocessing test run separately. Two older tests in test/dataset_test
+still import the retired datasets module and prevent unrestricted test collection.
+
+See the [paper draft](mask-study-manuscript.md) for results and limitations. The candidate
+contains code and aggregate statistics only. Exclude raw images, masks, individual scores,
+logs, profiles and model weights from the public bundle. Data agreement and institutional
+ethics documentation remain for author review. No release tag or journal submission yet.
